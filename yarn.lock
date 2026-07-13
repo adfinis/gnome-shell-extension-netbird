@@ -257,55 +257,46 @@
     "@eslint/core" "^1.2.1"
     levn "^0.4.1"
 
-"@girs/accountsservice-1.0@1.0.0-4.0.0-beta.38":
-  version "1.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/accountsservice-1.0/-/accountsservice-1.0-1.0.0-4.0.0-beta.38.tgz#7e8c3a1f657982df9968e35daf2d4017a9b9f84f"
-  integrity sha512-6QzytM5dztmMynF2bxN73EuNK9ArMFxkP2L8wUC7IH45zBeBOfYcqL85BFh2PmkGmqRk+Rli5EFR8dAkx3Ig5Q==
+"@girs/accountsservice-1.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/accountsservice-1.0/-/accountsservice-1.0-4.1.0.tgz#d0db2a77e312812e480ee0f9f12fe9da0046bfea"
+  integrity sha512-Kp8TXbun34nQJ6h0EOqmAJ8P8sd3huzJMPtdw2FOpTPzViFcUPC95fICi231Ur0FhfhH62lXZnHthifUKb01HQ==
   dependencies:
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/adw-1@^1.9.0-4.0.0-beta.38":
-  version "1.9.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/adw-1/-/adw-1-1.9.0-4.0.0-beta.38.tgz#263670faf2806cc0e07c89f788d0f87bbb7e32df"
-  integrity sha512-d9tPlKWLpI3gEz72s1G3tX57nNCQjLopOy6I3CNucOmqlF2PFC4f+Ubq8BOMrVFqbTOl/HkAu7vfGuRP+FjHNQ==
+"@girs/adw-1@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/adw-1/-/adw-1-4.1.0.tgz#64a69850fbc6e4b38f33f49243109ac8b181e9a6"
+  integrity sha512-Xv4doRXq7o9K+plUlrjl7e6ba04jtc7JS6U8JEMGZuNOL0BXsZa2lNbnLKKjUQnwzbh80EDECgyhiBkbhq7Heg==
   dependencies:
-    "@girs/cairo-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/freetype2-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gdk-4.0" "4.0.0-4.0.0-beta.38"
-    "@girs/gdkpixbuf-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/graphene-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/gsk-4.0" "4.0.0-4.0.0-beta.38"
-    "@girs/gtk-4.0" "4.20.1-4.0.0-beta.38"
-    "@girs/harfbuzz-0.0" "11.5.0-4.0.0-beta.38"
-    "@girs/pango-1.0" "1.57.0-4.0.0-beta.38"
-    "@girs/pangocairo-1.0" "1.0.0-4.0.0-beta.38"
+    "@girs/cairo-1.0" "^4.1.0"
+    "@girs/freetype2-2.0" "^4.1.0"
+    "@girs/gdk-4.0" "^4.1.0"
+    "@girs/gdkpixbuf-2.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/graphene-1.0" "^4.1.0"
+    "@girs/gsk-4.0" "^4.1.0"
+    "@girs/gtk-4.0" "^4.1.0"
+    "@girs/harfbuzz-0.0" "^4.1.0"
+    "@girs/pango-1.0" "^4.1.0"
+    "@girs/pangocairo-1.0" "^4.1.0"
 
-"@girs/atk-1.0@2.58.0-4.0.0-beta.38", "@girs/atk-1.0@^2.58.0-4.0.0-beta.38":
-  version "2.58.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/atk-1.0/-/atk-1.0-2.58.0-4.0.0-beta.38.tgz#d9f21de22d688d1b2e9b9df310539baed80631eb"
-  integrity sha512-rfLlLlAecHE1uAqK81DHZT27E1nVwN/pAHtgbgDUcu70UdHoCYAsQymLjk/tuDcTX0Lwp6U9x6w+GHG1sbYlQA==
+"@girs/atk-1.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/atk-1.0/-/atk-1.0-4.1.0.tgz#aef124b7db57e86d73f3a41b5993af8850c6484d"
+  integrity sha512-GBf3Ehc56boCbDx9lOt4hMWaETgxsUZ33Bfk022BVHhvWwXd5iWFt9wQHTiFkgJcAJjmPavhkouniAbuuBwH4Q==
   dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-
-"@girs/cairo-1.0@1.0.0-4.0.0-beta.38":
-  version "1.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/cairo-1.0/-/cairo-1.0-1.0.0-4.0.0-beta.38.tgz#c261a057df8d3b08125e166fa6b43477a9d0cbc9"
-  integrity sha512-VJa0vw9teZjCydDzWIcbNBwT37MSej52rqwBuQ/ir7+72+7dpzeudkNOOif1nDIulGu+RLAy4cgWbguQhsUH/Q==
-  dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
 "@girs/cairo-1.0@1.0.0-4.0.0-rc.1":
   version "1.0.0-4.0.0-rc.1"
@@ -316,135 +307,124 @@
     "@girs/glib-2.0" "2.88.0-4.0.0-rc.1"
     "@girs/gobject-2.0" "2.88.0-4.0.0-rc.1"
 
-"@girs/clutter-17@17.0.0-4.0.0-beta.38", "@girs/clutter-17@^17.0.0-4.0.0-beta.38":
-  version "17.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/clutter-17/-/clutter-17-17.0.0-4.0.0-beta.38.tgz#b2f959f89feca90ca53892617d500511aa99fad8"
-  integrity sha512-RMEuc08wCaqIc3UcGdJr183kcN7VD0Q2v5WLczK9/Hn2gfo7xcc+BWjPcsSu4SuBpJPwF248jc+2IBbdXBGbCA==
+"@girs/cairo-1.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/cairo-1.0/-/cairo-1.0-4.1.0.tgz#d4864f1d971a34c931185de23a57357465995708"
+  integrity sha512-iCdRmpCPpQn+skaJfLsDUvSSidKgQLAsFeah5Ac5I5dRmpdwCvDTsox6wreZssfhERWcUAldtWj7wXmSzPBLKg==
   dependencies:
-    "@girs/atk-1.0" "2.58.0-4.0.0-beta.38"
-    "@girs/cairo-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/cogl-17" "17.0.0-4.0.0-beta.38"
-    "@girs/freetype2-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/gl-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/graphene-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/harfbuzz-0.0" "11.5.0-4.0.0-beta.38"
-    "@girs/mtk-17" "17.0.0-4.0.0-beta.38"
-    "@girs/pango-1.0" "1.57.0-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/cogl-17@17.0.0-4.0.0-beta.38":
-  version "17.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/cogl-17/-/cogl-17-17.0.0-4.0.0-beta.38.tgz#303c8c0d75769461b2c3708d0feb0e91438639c3"
-  integrity sha512-fj4lZ07ZfcOwXAE/orU6cfP3Tlf1LUhfEgVFE3CAQs6nfSOtWzPYDzcaWmg4fYd6CA7iP1NmXh3slCxhzcbuJg==
+"@girs/clutter-18@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/clutter-18/-/clutter-18-4.1.0.tgz#c77b1ba207100e399104c18aa21ab3fdf2d039bc"
+  integrity sha512-1peMQVW/Uu22YoEG8Msx8lRQgOXy1Efuw2al03v6Lc0yWdAXdL8aWZ4d8p6YKAH6WTBmiMthWG60+bZqKur0Cw==
   dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/gl-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/graphene-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/mtk-17" "17.0.0-4.0.0-beta.38"
+    "@girs/atk-1.0" "^4.1.0"
+    "@girs/cairo-1.0" "^4.1.0"
+    "@girs/cogl-18" "^4.1.0"
+    "@girs/freetype2-2.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/gl-1.0" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/graphene-1.0" "^4.1.0"
+    "@girs/harfbuzz-0.0" "^4.1.0"
+    "@girs/mtk-18" "^4.1.0"
+    "@girs/pango-1.0" "^4.1.0"
 
-"@girs/cogl-2.0@^2.0.0-4.0.0-beta.38":
-  version "2.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/cogl-2.0/-/cogl-2.0-2.0.0-4.0.0-beta.38.tgz#70cbc23ba0644a608e8b0ddfb5f81c64d7801981"
-  integrity sha512-CgCDd2htvMjLXkUaDrfpFhpw7XVBs9eEQpNVXhU6A8NXxN/FetLt7y9sPiwSWtlL3WYxLqO3Zn0hKR5j7CRAVA==
+"@girs/cogl-18@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/cogl-18/-/cogl-18-4.1.0.tgz#e4d6f317fdf563c60a6037eb17b1e2204f97469f"
+  integrity sha512-eykux7piDFKlAoNpuEdzi7FjrD3TbSNlGCUHgKkkV8NEgU0WQr+SH15yCVMJDlqR4cxH8byESOaiXginEBIgEg==
   dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/gl-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/gl-1.0" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/graphene-1.0" "^4.1.0"
+    "@girs/mtk-18" "^4.1.0"
 
-"@girs/freetype2-2.0@2.0.0-4.0.0-beta.38":
-  version "2.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/freetype2-2.0/-/freetype2-2.0-2.0.0-4.0.0-beta.38.tgz#ed9b4e435cb17e961fcb14145de1209fcb2e75d1"
-  integrity sha512-543dlQheKHSVWIatqHNBiLceIWYzIJDXvofR3PfgarKMMi0IRkn1TndzxUxsLC4Eu24KgOKGZYjU1YPUMVGbgg==
+"@girs/freetype2-2.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/freetype2-2.0/-/freetype2-2.0-4.1.0.tgz#b871eda265f4d876f649c09d1ffcd4f89f0c1f67"
+  integrity sha512-/+fMzCY84TrKi5wcT/EVQulM9xPhCAA5cTaZclzufA01MvasA8vrPu5zEF8qhfYbm77ro94A8P6kWpcOf1LxEQ==
   dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/gck-2@4.4.0-4.0.0-beta.38":
-  version "4.4.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gck-2/-/gck-2-4.4.0-4.0.0-beta.38.tgz#795641130431c5c51a7525f37c2060913226d3b2"
-  integrity sha512-yy8TDv4G4SsM1U7sfKf07A01YxD5DpUN4eHEQodj6NzgXogdaeS/vmM7clChedlw0LkOebn68JVIfTja3rJLJw==
+"@girs/gck-2@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gck-2/-/gck-2-4.1.0.tgz#6f01f54c9376867050c24885f2e746c9189a9fd2"
+  integrity sha512-jrFH1iWhkGxFG2jCS+NYzWBM6jcaNYNysA3r9AT+EWmY7kVkMeGi9ec+LSqIqjC0qU/MaHaLIZ6HU6o34zZU3Q==
   dependencies:
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/gcr-4@4.4.0-4.0.0-beta.38", "@girs/gcr-4@^4.4.0-4.0.0-beta.38":
-  version "4.4.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gcr-4/-/gcr-4-4.4.0-4.0.0-beta.38.tgz#263cf024027daf5127246eaf27e31590c0aaee8c"
-  integrity sha512-dGEWwPhGWRBNgoI/TzX0whcGsKEbx9VXAcOWJdyHiB7HUefeECWxGHlcWK8NZD6mr0jhln+RjFiv/tB1QKUUDw==
+"@girs/gcr-4@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gcr-4/-/gcr-4-4.1.0.tgz#ef9418ff0cfe1b0af2e0cbecd9ec1eb0f56e8f44"
+  integrity sha512-gpwN7hDZDg7ZFvVKhQcRIm5BhmcprFigtn6NR5Kohsquc6YGiq70v9Xo19gmWRQMFMo3nB+mZAAjzvTbpXhCww==
   dependencies:
-    "@girs/gck-2" "4.4.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gck-2" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/gdesktopenums-3.0@3.0.0-4.0.0-beta.38":
-  version "3.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gdesktopenums-3.0/-/gdesktopenums-3.0-3.0.0-4.0.0-beta.38.tgz#718d36f1b1c1f9637122913d423c42c892575fce"
-  integrity sha512-wOwzQ6Q2RQxuWY/oe4yiDqtNV2TrLosteu698asWum4R3BLRIks3oVOghpTMlgKeA54fkvqOQ165E1OOAoW8YQ==
+"@girs/gdesktopenums-3.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gdesktopenums-3.0/-/gdesktopenums-3.0-4.1.0.tgz#0a2ec633afc1db5c9634e3e1a8784802c1d09af2"
+  integrity sha512-itkzeTHIezAVpuQgqDPKPPt00KOUZRPPdQBU4Ac/4/nKZTcmKwPFfLgQjgkcX1V4UQYknvGFoEY2E8X2tJagiQ==
   dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/gdk-4.0@4.0.0-4.0.0-beta.38":
-  version "4.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gdk-4.0/-/gdk-4.0-4.0.0-4.0.0-beta.38.tgz#81ae6dbd2c4ebb750cafd9f4b55c01d35f8ac3a0"
-  integrity sha512-hk6SG4pCcezKp2VNxJc0TC1gkZe3C8shD8sRQ3bUGyWl/9581WM2/8UU+W6fOf3SwXA1hquN6d3SjKbqkFNRKg==
+"@girs/gdk-4.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gdk-4.0/-/gdk-4.0-4.1.0.tgz#c20853ee29023fd50bd3976c90ff3a38929b1559"
+  integrity sha512-Wf7ZaDS2e+DUJwEBVn/DQux42b2KQYNhWeaheK7nx5Ia6Y/w3Xpm/yqqYJh+KnZ+y8IgypjpscjL4qBkr944rw==
   dependencies:
-    "@girs/cairo-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/freetype2-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gdkpixbuf-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/harfbuzz-0.0" "11.5.0-4.0.0-beta.38"
-    "@girs/pango-1.0" "1.57.0-4.0.0-beta.38"
-    "@girs/pangocairo-1.0" "1.0.0-4.0.0-beta.38"
+    "@girs/cairo-1.0" "^4.1.0"
+    "@girs/freetype2-2.0" "^4.1.0"
+    "@girs/gdkpixbuf-2.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/harfbuzz-0.0" "^4.1.0"
+    "@girs/pango-1.0" "^4.1.0"
+    "@girs/pangocairo-1.0" "^4.1.0"
 
-"@girs/gdkpixbuf-2.0@2.0.0-4.0.0-beta.38":
-  version "2.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gdkpixbuf-2.0/-/gdkpixbuf-2.0-2.0.0-4.0.0-beta.38.tgz#4de5e39216c487ec74aa0e6bb652b5560a6886dc"
-  integrity sha512-L8NE18rhj100lRGMnf7lNUdr6pHw2co1UtExxDnglba5lNee4NoyF/u8g4Mk3toPU0fAu+ug91HJ4o2mIJd7MQ==
+"@girs/gdkpixbuf-2.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gdkpixbuf-2.0/-/gdkpixbuf-2.0-4.1.0.tgz#f263901f3bbb7b77de119f4ed8b592068faf9f1c"
+  integrity sha512-i89aPIgZPSD1/UNH5PlsT7660HtqfPu8eU5TeSedUV7H5kCWXRO11SqbRpGJoa3ScMu8UU0LOkgFB1f1x0QefA==
   dependencies:
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/gdm-1.0@^1.0.0-4.0.0-beta.38":
-  version "1.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gdm-1.0/-/gdm-1.0-1.0.0-4.0.0-beta.38.tgz#c55437729d7e7894325a221a18c9cfdde9b9c474"
-  integrity sha512-THhxqOlt75mv3PmmLMe0Y5wdXIf0XbIIKuBuScSFO+3Vp5sgHJz+UXfktVzwKKCTN4PkAU01zBlMW6gRsyLsQA==
+"@girs/gdm-1.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gdm-1.0/-/gdm-1.0-4.1.0.tgz#05d67a40c4374758fb70f95c9d905d3e083ba031"
+  integrity sha512-JwIbQx1ABn0FSahUCXFyTrPkF7W38z6wyx2ydW+5ge5j2YKJTmadFd+/vK4BKyJgwkH9IjseLeWXzUrhQurBKQ==
   dependencies:
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-
-"@girs/gio-2.0@2.86.0-4.0.0-beta.38", "@girs/gio-2.0@^2.86.0-4.0.0-beta.38":
-  version "2.86.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gio-2.0/-/gio-2.0-2.86.0-4.0.0-beta.38.tgz#f84ec9c0f5634f713aabd8323e68a345f29437fd"
-  integrity sha512-hKCyDEqSIgqcZeFf63KNrUnrYtAuJ0yfIypbdLgNEMbJBPQ/e3ZiwzWa7i3OPCh52Cnl9qYRdj8MSbZndpyZiQ==
-  dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
 "@girs/gio-2.0@2.88.0-4.0.0-rc.1":
   version "2.88.0-4.0.0-rc.1"
@@ -466,28 +446,28 @@
     "@girs/gmodule-2.0" "^2.0.0-4.0.0-beta.23"
     "@girs/gobject-2.0" "^2.84.0-4.0.0-beta.23"
 
-"@girs/giounix-2.0@2.0.0-4.0.0-beta.38", "@girs/giounix-2.0@^2.0.0-4.0.0-beta.38":
-  version "2.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/giounix-2.0/-/giounix-2.0-2.0.0-4.0.0-beta.38.tgz#9abb36b383d7ae696c59724812d22487935820e3"
-  integrity sha512-dSEbx3f/qFQTJLDFYy8DK5YRMtNc3RnWTuTaaKVN8FMeTiJRLVED+uv5LLR1zvjGac0R1mg0wqpwRTybVhfUXA==
+"@girs/gio-2.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gio-2.0/-/gio-2.0-4.1.0.tgz#391cc766920c10236161ba4ff4d655e1232627c3"
+  integrity sha512-irRUpGEOHknlk4TNoOlAaBCg/jCGZKZv8Ulr23mmqf+MTI6ygDcbJY6bdHAf5dZfbgkOXjhXRl753j8F850W9Q==
   dependencies:
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/gjs@4.0.0-beta.38":
-  version "4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gjs/-/gjs-4.0.0-beta.38.tgz#d9bb78002cfa16b31d36d2bab25bc82fc8fe1eed"
-  integrity sha512-eI/9lfI1mQpXN8RsKiNRFWJso6LgQe9Eb+YxLAdKarD5fccvIRx3chsyIyhw5tYH7VvgaZkqm1c4GX7pDDokBQ==
+"@girs/giounix-2.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/giounix-2.0/-/giounix-2.0-4.1.0.tgz#ee7852133821e48fde266df57414f7a9ddcc875e"
+  integrity sha512-e3JbHrw+MDbY4NzgMAIh7OUkA7bRfe8AuivklDPNF4b42q+ROyY2A1FZ+wYWGDYuRcjj8vokgDYIJ9hFy1wbAQ==
   dependencies:
-    "@girs/cairo-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/gjs@4.0.0-rc.1", "@girs/gjs@^4.0.0-beta.23", "@girs/gjs@^4.0.0-beta.38", "@girs/gjs@^4.0.0-beta.43":
+"@girs/gjs@4.0.0-rc.1":
   version "4.0.0-rc.1"
   resolved "https://registry.yarnpkg.com/@girs/gjs/-/gjs-4.0.0-rc.1.tgz#b820022612c381bbaab1cf87fa6796c90582724e"
   integrity sha512-QwR/37kLXNtvtLuUBWoCSuTfXUb0Lnr5kbrRMk/6jxVJVvrtMrvu4taKMTPOlUFYbLLSZTC6wtDvXCp/LXYPdg==
@@ -497,21 +477,23 @@
     "@girs/glib-2.0" "2.88.0-4.0.0-rc.1"
     "@girs/gobject-2.0" "2.88.0-4.0.0-rc.1"
 
-"@girs/gl-1.0@1.0.0-4.0.0-beta.38":
-  version "1.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gl-1.0/-/gl-1.0-1.0.0-4.0.0-beta.38.tgz#24df7a478ae132688553991bdceeb4c201101913"
-  integrity sha512-ZcqPtWLEoaQraYgfhpk8tUAOCVp4aSOBdr+7XB/HhmTiG80hLktc11n1ETPFlTfeUhsnvBLhejZBax9diWLVcg==
+"@girs/gjs@^4.0.0-beta.23", "@girs/gjs@^4.0.0-beta.43", "@girs/gjs@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gjs/-/gjs-4.1.0.tgz#f38b23d18f8691863ad7d8fc22891049c31f24ed"
+  integrity sha512-fF6beHhI/DW/4WF2JVDRVpjnWuae93euyr4NXOOTNXwaatDxbMB21jte+b0+Qc7eUEqjIUhV10Hq6ztl4hKWQg==
   dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/cairo-1.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/glib-2.0@2.86.0-4.0.0-beta.38", "@girs/glib-2.0@^2.86.0-4.0.0-beta.38":
-  version "2.86.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/glib-2.0/-/glib-2.0-2.86.0-4.0.0-beta.38.tgz#12438afb063a26a631a109987d832d12e4848b19"
-  integrity sha512-TFbrh5+Y3pb61synbhi37VrRzh0e+JQaRCzfGbe7oewUq0v7Sb8eSi2Fmj98r5tCizaRYptqgt6bxG7G5cFzVg==
+"@girs/gl-1.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gl-1.0/-/gl-1.0-4.1.0.tgz#54996f6b721fe9f6783a540c9e9ab55bb6c5ffa4"
+  integrity sha512-DO2ibBPLGJe9IRWjQQ1zR7bVjk6yBWsvnN1W1fCweNItavJ2+fwTkyo8uHUnYtn5X2FIlx+drkO8VggFnbwdVA==
   dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
 "@girs/glib-2.0@2.88.0-4.0.0-rc.1":
   version "2.88.0-4.0.0-rc.1"
@@ -529,14 +511,13 @@
     "@girs/gjs" "^4.0.0-beta.23"
     "@girs/gobject-2.0" "^2.84.0-4.0.0-beta.23"
 
-"@girs/gmodule-2.0@2.0.0-4.0.0-beta.38":
-  version "2.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gmodule-2.0/-/gmodule-2.0-2.0.0-4.0.0-beta.38.tgz#9d5ee6fa43117afadf81a6d73bab09a46aff20ec"
-  integrity sha512-BmspJtwdBSfCJRZQMxn3gx6H9FNcoqCebFXK2UKknq18DIo8U2q4iN/jQBWPoLh2siK9LhCdL2egoyXteTy1NA==
+"@girs/glib-2.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/glib-2.0/-/glib-2.0-4.1.0.tgz#e0255593bff0ca3cc25ae8c55feb6069cadeac72"
+  integrity sha512-1OeIRobL8UEPP5HXD+lwEgM3643aof+mJ6GJD6TMtzuI9ZbuVyS9MJjQopHW+YrRSLAZwfSQXm2WipA3p3EZmg==
   dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
 "@girs/gmodule-2.0@2.0.0-4.0.0-rc.1", "@girs/gmodule-2.0@^2.0.0-4.0.0-beta.23":
   version "2.0.0-4.0.0-rc.1"
@@ -547,87 +528,88 @@
     "@girs/glib-2.0" "2.88.0-4.0.0-rc.1"
     "@girs/gobject-2.0" "2.88.0-4.0.0-rc.1"
 
-"@girs/gnome-shell@^49.1.0":
-  version "49.1.0"
-  resolved "https://registry.yarnpkg.com/@girs/gnome-shell/-/gnome-shell-49.1.0.tgz#14ba96a7e11f1b69faa9cda19c21f16f2a34d75b"
-  integrity sha512-14Re6+DIrozWOErzW9fqvTAn0o9/1rMZuSDQ7BPIC+MYxmNmIlqzjo0kecbkXMN4ZY1zRpgfahbkiFwjJYZmfQ==
+"@girs/gmodule-2.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gmodule-2.0/-/gmodule-2.0-4.1.0.tgz#f1f57f5e0a360a295e2e99d4a4aea4981820b6c5"
+  integrity sha512-yOFTdnvD61ohMDk12T2Rhcve6vP4/vZpwb/0iQYLu4ZOTD6cazMEdpM+ncZSj8beffbRqTfd7H81HNAriVVm5Q==
   dependencies:
-    "@girs/accountsservice-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/adw-1" "^1.9.0-4.0.0-beta.38"
-    "@girs/atk-1.0" "^2.58.0-4.0.0-beta.38"
-    "@girs/clutter-17" "^17.0.0-4.0.0-beta.38"
-    "@girs/cogl-2.0" "^2.0.0-4.0.0-beta.38"
-    "@girs/gcr-4" "^4.4.0-4.0.0-beta.38"
-    "@girs/gdm-1.0" "^1.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "^2.86.0-4.0.0-beta.38"
-    "@girs/giounix-2.0" "^2.0.0-4.0.0-beta.38"
-    "@girs/gjs" "^4.0.0-beta.38"
-    "@girs/glib-2.0" "^2.86.0-4.0.0-beta.38"
-    "@girs/gnomebg-4.0" "^4.0.0-4.0.0-beta.38"
-    "@girs/gnomebluetooth-3.0" "^3.0.0-4.0.0-beta.38"
-    "@girs/gnomedesktop-4.0" "^4.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "^2.86.0-4.0.0-beta.38"
-    "@girs/gtk-4.0" "^4.20.1-4.0.0-beta.38"
-    "@girs/gvc-1.0" "^1.0.0-4.0.0-beta.38"
-    "@girs/meta-17" "^17.0.0-4.0.0-beta.38"
-    "@girs/mtk-17" "^17.0.0-4.0.0-beta.38"
-    "@girs/polkit-1.0" "^1.0.0-4.0.0-beta.38"
-    "@girs/shell-17" "^17.0.0-4.0.0-beta.38"
-    "@girs/shew-0" "^0.0.0-4.0.0-beta.38"
-    "@girs/st-17" "^17.0.0-4.0.0-beta.38"
-    "@girs/upowerglib-1.0" "^0.99.1-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/gnomebg-4.0@^4.0.0-4.0.0-beta.38":
-  version "4.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gnomebg-4.0/-/gnomebg-4.0-4.0.0-4.0.0-beta.38.tgz#892baad6b7a4d3dab0f1bffc2b2d9a13b20fba03"
-  integrity sha512-cTJIgX9ybCUIXJ0yDaBRICIAHoApqcjDdtSgbbYJQdRs7HCGPocblA9UP7Bmp155U/p4UIR2WMqpS+ttVbWBew==
+"@girs/gnome-shell@^50.0.4":
+  version "50.0.4"
+  resolved "https://registry.yarnpkg.com/@girs/gnome-shell/-/gnome-shell-50.0.4.tgz#94ffd5da74dd8347cb4d57e32401842a52620216"
+  integrity sha512-69phtdJHMPUBxVRDqfE4JWSZeauTIl0zFuILMIkJbqyHOb1U9sxN7yN59x+pJWGxVTktFz/Y9uXKjDzOcHlYFA==
   dependencies:
-    "@girs/cairo-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/freetype2-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gdesktopenums-3.0" "3.0.0-4.0.0-beta.38"
-    "@girs/gdk-4.0" "4.0.0-4.0.0-beta.38"
-    "@girs/gdkpixbuf-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gnomedesktop-4.0" "4.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/harfbuzz-0.0" "11.5.0-4.0.0-beta.38"
-    "@girs/pango-1.0" "1.57.0-4.0.0-beta.38"
-    "@girs/pangocairo-1.0" "1.0.0-4.0.0-beta.38"
+    "@girs/accountsservice-1.0" "^4.1.0"
+    "@girs/adw-1" "^4.1.0"
+    "@girs/atk-1.0" "^4.1.0"
+    "@girs/clutter-18" "^4.1.0"
+    "@girs/cogl-18" "^4.1.0"
+    "@girs/gcr-4" "^4.1.0"
+    "@girs/gdm-1.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/giounix-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gnomebg-4.0" "^4.1.0"
+    "@girs/gnomebluetooth-3.0" "^4.1.0"
+    "@girs/gnomedesktop-4.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/gtk-4.0" "^4.1.0"
+    "@girs/gvc-1.0" "^4.1.0"
+    "@girs/meta-18" "^4.1.0"
+    "@girs/mtk-18" "^4.1.0"
+    "@girs/polkit-1.0" "^4.1.0"
+    "@girs/shell-18" "^4.1.0"
+    "@girs/shew-0" "^4.1.0"
+    "@girs/st-18" "^4.1.0"
+    "@girs/upowerglib-1.0" "^4.1.0"
 
-"@girs/gnomebluetooth-3.0@^3.0.0-4.0.0-beta.38":
-  version "3.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gnomebluetooth-3.0/-/gnomebluetooth-3.0-3.0.0-4.0.0-beta.38.tgz#12e31a5b929374ca8301058c670db683de36199a"
-  integrity sha512-39h4y38Rw2BvMWj190zJhDoT5Ehnh4XsX5vqt1Ix88oFOtZ7hdxVQWJ4Vxg0nYMwKN3SIqGA1KeaGcwfeOYVXQ==
+"@girs/gnomebg-4.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gnomebg-4.0/-/gnomebg-4.0-4.1.0.tgz#28649e0b4ea16f79f4b6b791f1652d2ad07b70db"
+  integrity sha512-9uha/ow4xAEqTiUkd0ew3vRlYTz3YHSG3HMQiGcVYdE/pWHFHjXQ5pToOIyQoDLL+HhoFy7XCUCCBxkgTuSk7w==
   dependencies:
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/cairo-1.0" "^4.1.0"
+    "@girs/freetype2-2.0" "^4.1.0"
+    "@girs/gdesktopenums-3.0" "^4.1.0"
+    "@girs/gdk-4.0" "^4.1.0"
+    "@girs/gdkpixbuf-2.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gnomedesktop-4.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/harfbuzz-0.0" "^4.1.0"
+    "@girs/pango-1.0" "^4.1.0"
+    "@girs/pangocairo-1.0" "^4.1.0"
 
-"@girs/gnomedesktop-4.0@4.0.0-4.0.0-beta.38", "@girs/gnomedesktop-4.0@^4.0.0-4.0.0-beta.38":
-  version "4.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gnomedesktop-4.0/-/gnomedesktop-4.0-4.0.0-4.0.0-beta.38.tgz#1d6a96addf7e695324b0426057315b8ab78c5bf6"
-  integrity sha512-dVeHh4R3HlWQ1Up9N1V09cMiOXst073WQFJ3pJfmJ45RkbJLLlNZrLjO5+e1GUyF9Bq1NzDgTBOUR4xCIIW6dw==
+"@girs/gnomebluetooth-3.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gnomebluetooth-3.0/-/gnomebluetooth-3.0-4.1.0.tgz#d9b4e47edbf7c1d41a1b45f80eab9820d1a6611f"
+  integrity sha512-V0Lo4JE0jotRbXZume/ZpoxUDyX8u1Iw8TD7i26iaMcsTQkNaEJdoNZfhL2WVW1rTU4pwkHD8IGJ2jZLTGInhA==
   dependencies:
-    "@girs/gdesktopenums-3.0" "3.0.0-4.0.0-beta.38"
-    "@girs/gdkpixbuf-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/gobject-2.0@2.86.0-4.0.0-beta.38", "@girs/gobject-2.0@^2.86.0-4.0.0-beta.38":
-  version "2.86.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gobject-2.0/-/gobject-2.0-2.86.0-4.0.0-beta.38.tgz#37b578ff852bffec1f3e1b40bef1aa0864866b51"
-  integrity sha512-oYrm6Gb/tCQosMkN8Beu5jqGRkJ7LED4O1H1dKYOI4SnP1Ojb66A9ECy78yTO8piBtMopsbRODV81yKniVtKKA==
+"@girs/gnomedesktop-4.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gnomedesktop-4.0/-/gnomedesktop-4.0-4.1.0.tgz#39015cc39f3a979a4b1deada2ab66c0f234d9154"
+  integrity sha512-Rh1kcycDgjI29sjuP+72SODLEqYKxVAZ+FV5DUBmDOVjfNLTlIPPM/1bsTvsqrZxpvZ3ISBPZlsMg7pxLrPWxw==
   dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gdesktopenums-3.0" "^4.1.0"
+    "@girs/gdkpixbuf-2.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
 "@girs/gobject-2.0@2.88.0-4.0.0-rc.1":
   version "2.88.0-4.0.0-rc.1"
@@ -645,171 +627,179 @@
     "@girs/gjs" "^4.0.0-beta.23"
     "@girs/glib-2.0" "^2.84.0-4.0.0-beta.23"
 
-"@girs/graphene-1.0@1.0.0-4.0.0-beta.38":
-  version "1.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/graphene-1.0/-/graphene-1.0-1.0.0-4.0.0-beta.38.tgz#48373d4fa7c7e700991a5f4cff27b87546d9d39d"
-  integrity sha512-zqCyLXFqsOJtCnwUR6lI6HBVdaJ6aKsA25y+6xK2dFO/NChOjH0hmBuVyTQiyLe+4jGW700o+uYIYlrpEXT/7Q==
+"@girs/gobject-2.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gobject-2.0/-/gobject-2.0-4.1.0.tgz#0ac0703b190bf4f7e4dd2af466130dff42d73ff1"
+  integrity sha512-5hPKlUOe8WdFQ6/uMS/0FEKC60ZNNJryIv9Qd4QB1jJkTHiah9TSQH4QVZNF14lQDxxYjAIgY8mcchGL2+bteA==
   dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
 
-"@girs/gsk-4.0@4.0.0-4.0.0-beta.38":
-  version "4.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gsk-4.0/-/gsk-4.0-4.0.0-4.0.0-beta.38.tgz#638d0016fe1712f1e3a9f9a1990ebea3ac07e17d"
-  integrity sha512-BfYpVfmKjD7Tq58W5p9fcU6Mvg3QcNRjJ1oQn05d/Xk1rjQmsk6tkcTkK3i/KIOhA9eVadQsMlFFWuN0KBE5Dw==
+"@girs/graphene-1.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/graphene-1.0/-/graphene-1.0-4.1.0.tgz#951d23001f1759ef44304872e6a242d030a1a470"
+  integrity sha512-fCwGsfj7wryyakZ9RzLT9+LS59nk9IDVd0OEsK15njhGqTEQ0/96MiFHvyVhCnjcU1ifgz/PdY5uGqKnLXth1g==
   dependencies:
-    "@girs/cairo-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/freetype2-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gdk-4.0" "4.0.0-4.0.0-beta.38"
-    "@girs/gdkpixbuf-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/graphene-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/harfbuzz-0.0" "11.5.0-4.0.0-beta.38"
-    "@girs/pango-1.0" "1.57.0-4.0.0-beta.38"
-    "@girs/pangocairo-1.0" "1.0.0-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/gtk-4.0@4.20.1-4.0.0-beta.38", "@girs/gtk-4.0@^4.20.1-4.0.0-beta.38":
-  version "4.20.1-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gtk-4.0/-/gtk-4.0-4.20.1-4.0.0-beta.38.tgz#aa24c25fc091fd481c62c52040839cbebe9f5bfc"
-  integrity sha512-lNujJDta1YK3/9Inp5HrtF/JOMN5EmD+3U7diRTyWNzc2KdaN2jO2mk90taaGK28xhoCC+VESkFkQAgFTwZXWw==
+"@girs/gsk-4.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gsk-4.0/-/gsk-4.0-4.1.0.tgz#895ca44db402cf34ec1c15d228527377365a2129"
+  integrity sha512-wwgerEraNWX/sXiOnh3q2HrCC+kkdh2W8dXbP40eSEMmanIcXe7sC4nyDHSor1mp3y3XPvpS0BdiNfl4fxWx6A==
   dependencies:
-    "@girs/cairo-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/freetype2-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gdk-4.0" "4.0.0-4.0.0-beta.38"
-    "@girs/gdkpixbuf-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/graphene-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/gsk-4.0" "4.0.0-4.0.0-beta.38"
-    "@girs/harfbuzz-0.0" "11.5.0-4.0.0-beta.38"
-    "@girs/pango-1.0" "1.57.0-4.0.0-beta.38"
-    "@girs/pangocairo-1.0" "1.0.0-4.0.0-beta.38"
+    "@girs/cairo-1.0" "^4.1.0"
+    "@girs/freetype2-2.0" "^4.1.0"
+    "@girs/gdk-4.0" "^4.1.0"
+    "@girs/gdkpixbuf-2.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/graphene-1.0" "^4.1.0"
+    "@girs/harfbuzz-0.0" "^4.1.0"
+    "@girs/pango-1.0" "^4.1.0"
+    "@girs/pangocairo-1.0" "^4.1.0"
 
-"@girs/gvc-1.0@1.0.0-4.0.0-beta.38", "@girs/gvc-1.0@^1.0.0-4.0.0-beta.38":
-  version "1.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/gvc-1.0/-/gvc-1.0-1.0.0-4.0.0-beta.38.tgz#250c1fdec1a7d0f8a78a7669bd822d73a26ca413"
-  integrity sha512-AUJ+6Aj7y9Q/3RYTCQJBtr1sckUodwJaE3ue1Ap7bCOy/ybiZdCGlucJqSfpT8B3VV5SUztqlxEcOhyGgpvtNQ==
+"@girs/gtk-4.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gtk-4.0/-/gtk-4.0-4.1.0.tgz#645c2fd6e29d367c0825312582d957610cfd741f"
+  integrity sha512-4stUvqZtBE3Fv6qhPF6yVVNhVgm9M5HD3WqTXEVxN3GmR8GtBTBSORHYPYSURQzfTASaHlctMmfg5II2A/KFVQ==
   dependencies:
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/cairo-1.0" "^4.1.0"
+    "@girs/freetype2-2.0" "^4.1.0"
+    "@girs/gdk-4.0" "^4.1.0"
+    "@girs/gdkpixbuf-2.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/graphene-1.0" "^4.1.0"
+    "@girs/gsk-4.0" "^4.1.0"
+    "@girs/harfbuzz-0.0" "^4.1.0"
+    "@girs/pango-1.0" "^4.1.0"
+    "@girs/pangocairo-1.0" "^4.1.0"
 
-"@girs/harfbuzz-0.0@11.5.0-4.0.0-beta.38":
-  version "11.5.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/harfbuzz-0.0/-/harfbuzz-0.0-11.5.0-4.0.0-beta.38.tgz#c633848f9a9e391dab64928e437e34b4661ad8b6"
-  integrity sha512-XRf/neZYpEkinNZ8SCRKIao3RNVJzMeYcjuO1b1tbqVCrN7uVZ+MIaDW5NjWKi0K6IQSyZWdDgkzrtOrIN4CWQ==
+"@girs/gvc-1.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/gvc-1.0/-/gvc-1.0-4.1.0.tgz#0f706485a68719af2a2baf3a809098e48e40dbbf"
+  integrity sha512-L+y6qJUxw5IhrO45UipRrWoUInW1t0zhcHWfpw2ageZVTlEqaSsdk82dNPAElmNqRvcKUZUrgZLwJEWx+A2fUg==
   dependencies:
-    "@girs/freetype2-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/meta-17@17.0.0-4.0.0-beta.38", "@girs/meta-17@^17.0.0-4.0.0-beta.38":
-  version "17.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/meta-17/-/meta-17-17.0.0-4.0.0-beta.38.tgz#71b2afc8aeca1c8c8f4338c41f0b9b7eaf98775b"
-  integrity sha512-mP2q0hcVSuEzdavw6Lp3X5dHnG5F5B37GN0JAKX8v3jnpJ28HlcrsadtW9SmCmX5EHDc5pVyslcnNoF3YD1fJQ==
+"@girs/harfbuzz-0.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/harfbuzz-0.0/-/harfbuzz-0.0-4.1.0.tgz#c1f9d9d599746152c944ed40d074467dd1a35d35"
+  integrity sha512-370ny6RjcbGFRk6/50AFpCPteWgEN1y+2MyLXwSXGV0duJNlHBHOTtnuPTHkv+gGxp+s3/YTaQWa5UGzkVYN8g==
   dependencies:
-    "@girs/atk-1.0" "2.58.0-4.0.0-beta.38"
-    "@girs/cairo-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/clutter-17" "17.0.0-4.0.0-beta.38"
-    "@girs/cogl-17" "17.0.0-4.0.0-beta.38"
-    "@girs/freetype2-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gdesktopenums-3.0" "3.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/gl-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/graphene-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/harfbuzz-0.0" "11.5.0-4.0.0-beta.38"
-    "@girs/mtk-17" "17.0.0-4.0.0-beta.38"
-    "@girs/pango-1.0" "1.57.0-4.0.0-beta.38"
-    "@girs/xfixes-4.0" "4.0.0-4.0.0-beta.38"
-    "@girs/xlib-2.0" "2.0.0-4.0.0-beta.38"
+    "@girs/freetype2-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/mtk-17@17.0.0-4.0.0-beta.38", "@girs/mtk-17@^17.0.0-4.0.0-beta.38":
-  version "17.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/mtk-17/-/mtk-17-17.0.0-4.0.0-beta.38.tgz#3d56808570bcd851fd9df4a3fcd4a79023dc7481"
-  integrity sha512-1uTef46Q2rjjsSaUXJnKdN3vZC8dktn1xX1mpwaTDbSyZ85Og9DGa95N1ZJFSRqmXuR3roYh6m5WxhoF59E9zA==
+"@girs/meta-18@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/meta-18/-/meta-18-4.1.0.tgz#4940717abf0d9afbb3c1d6a8e0aa1e1f4eb7e104"
+  integrity sha512-KjEMVcOK6ny0nxxsdWI5RrxOSuhj7zh6mrH2EttaXbloqaLmbOCc2bhh61P7zjkhpanattuiEB8x+u3JQjj0tQ==
   dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/graphene-1.0" "1.0.0-4.0.0-beta.38"
+    "@girs/atk-1.0" "^4.1.0"
+    "@girs/cairo-1.0" "^4.1.0"
+    "@girs/clutter-18" "^4.1.0"
+    "@girs/cogl-18" "^4.1.0"
+    "@girs/freetype2-2.0" "^4.1.0"
+    "@girs/gdesktopenums-3.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/gl-1.0" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/graphene-1.0" "^4.1.0"
+    "@girs/harfbuzz-0.0" "^4.1.0"
+    "@girs/mtk-18" "^4.1.0"
+    "@girs/pango-1.0" "^4.1.0"
+    "@girs/xfixes-4.0" "^4.1.0"
+    "@girs/xlib-2.0" "^4.1.0"
 
-"@girs/nm-1.0@1.49.4-4.0.0-beta.38":
-  version "1.49.4-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/nm-1.0/-/nm-1.0-1.49.4-4.0.0-beta.38.tgz#1e22d0d8d1f080badfd97c784c0df2b8dfc0bcab"
-  integrity sha512-m0+qaufIW4LLrz7yx2qLCryF1Oq6MTzvLXb28KGv1iA99WVr+74ytGgUbvxCAh3fbPErSb1UCpemLr/7SmwT4g==
+"@girs/mtk-18@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/mtk-18/-/mtk-18-4.1.0.tgz#96e89658d2f84523acd2c881ce91c6ab8a5f9142"
+  integrity sha512-6Jc6i+g/CRbjskXUw8pwLxfLb4/YVsXrWZy6W4QWgbZzJAxIEZqCBCEhMKSJEcpuyfY382wOpEAGAZCYgHGxrw==
   dependencies:
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/graphene-1.0" "^4.1.0"
 
-"@girs/pango-1.0@1.57.0-4.0.0-beta.38":
-  version "1.57.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/pango-1.0/-/pango-1.0-1.57.0-4.0.0-beta.38.tgz#f2113db6e04b71d676555ceb9301f3c0af044e0e"
-  integrity sha512-fnTzVVhKb4XjGrnuqk9X++KDe2bk84Hg5472O2UrtIT1A6dzMS6gWhSvaw0ULZH/Ypj9WN12B0oceWynR6unLw==
+"@girs/nm-1.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/nm-1.0/-/nm-1.0-4.1.0.tgz#b4f860ffec4f0458927252e2310ef577b5350315"
+  integrity sha512-ggBoqJ1bBeqWUMkoZTMGgTVVB5FWZk3Wm+bVUzMvrcOEhriS4XiToxvtOZ4SyObvNMaUvYku/pIAADxpVTWacg==
   dependencies:
-    "@girs/cairo-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/freetype2-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/harfbuzz-0.0" "11.5.0-4.0.0-beta.38"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/pangocairo-1.0@1.0.0-4.0.0-beta.38":
-  version "1.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/pangocairo-1.0/-/pangocairo-1.0-1.0.0-4.0.0-beta.38.tgz#1151a60676b37ee9628719871499c32f9c061c0a"
-  integrity sha512-BY4rEgQW0H1c/24v+FGBjSZgZ6rk2Y4+ka9/WldUs74N1ZOh6nS4lHKUyy0antylQ7x0Fnw5UHgN0PbpdjkGuQ==
+"@girs/pango-1.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/pango-1.0/-/pango-1.0-4.1.0.tgz#42edb8bea7077ad975b954e9f2438d6cb00ba817"
+  integrity sha512-hHDkTA1fyEDsfn4z2q8xDszXS3PgAqcKEjpFL4Xy0w70+JGW+704uxdi5qLRsi/wfjo6bc5K1v2pNsg3yYLiCg==
   dependencies:
-    "@girs/cairo-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/freetype2-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/harfbuzz-0.0" "11.5.0-4.0.0-beta.38"
-    "@girs/pango-1.0" "1.57.0-4.0.0-beta.38"
+    "@girs/cairo-1.0" "^4.1.0"
+    "@girs/freetype2-2.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/harfbuzz-0.0" "^4.1.0"
 
-"@girs/polkit-1.0@1.0.0-4.0.0-beta.38", "@girs/polkit-1.0@^1.0.0-4.0.0-beta.38":
-  version "1.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/polkit-1.0/-/polkit-1.0-1.0.0-4.0.0-beta.38.tgz#4c5f4be0fc4c831bbd97e9775d36b3a01bd9b597"
-  integrity sha512-jcz4/vUtchFQyM3OjSzpEAahsZ2/TGttgxcuxDeEGUMXrIjh7YC4w1oq2CLsRbTyVe843ZLNEkmR+dNGsAMfvQ==
+"@girs/pangocairo-1.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/pangocairo-1.0/-/pangocairo-1.0-4.1.0.tgz#0f5ef1bc3062649fac04dc862cc88a595e6c9e5b"
+  integrity sha512-F1C18l6cQN8xCz4M+1zarllpMRkpPjlZcYiWVA9lTPDZnyfr47JAZGTBQUo/iayKfABMO1BHxeBJqOP2e87S3g==
   dependencies:
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/cairo-1.0" "^4.1.0"
+    "@girs/freetype2-2.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/harfbuzz-0.0" "^4.1.0"
+    "@girs/pango-1.0" "^4.1.0"
 
-"@girs/polkitagent-1.0@1.0.0-4.0.0-beta.38":
-  version "1.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/polkitagent-1.0/-/polkitagent-1.0-1.0.0-4.0.0-beta.38.tgz#4c4e8f326d0f5d4158e447282a5da814d019fab6"
-  integrity sha512-I4v8/4ID0nGm7z6muGr3KxdavMFTEZbCw5vTXfenRx6hptIjed3XspExY4komxO03ImGUQ9e+bsC0g2gSvMesg==
+"@girs/polkit-1.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/polkit-1.0/-/polkit-1.0-4.1.0.tgz#774a431b76290710f3b8b4c7cbd998a864f575ab"
+  integrity sha512-lYyv3udRMc9umEBDCB9YlbVKdaIn/CGxGe7EOxI7HzX0/aMbWMHI6XfhDHYwyrcmnIDD0BviVZxPOaYDXTTimA==
   dependencies:
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/polkit-1.0" "1.0.0-4.0.0-beta.38"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+
+"@girs/polkitagent-1.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/polkitagent-1.0/-/polkitagent-1.0-4.1.0.tgz#69d860f5fb2f8296be93c56238266866026bbdf4"
+  integrity sha512-RYY7dceP+HQkOAaCM3uucmLsnnp4lNRxVH4PTxQE/yDt46mG2YjWE+pb7ksoZph4LWcMgaOhUKpLEJdNtULLRQ==
+  dependencies:
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/polkit-1.0" "^4.1.0"
 
 "@girs/secret-1@^0.21.7-4.0.0-rc.1":
   version "0.21.7-4.0.0-rc.1"
@@ -822,60 +812,60 @@
     "@girs/gmodule-2.0" "2.0.0-4.0.0-rc.1"
     "@girs/gobject-2.0" "2.88.0-4.0.0-rc.1"
 
-"@girs/shell-17@^17.0.0-4.0.0-beta.38":
-  version "17.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/shell-17/-/shell-17-17.0.0-4.0.0-beta.38.tgz#528a4c39d0ef793ecf5b8905afe13276c9bfe4ee"
-  integrity sha512-9NKUpq55Sp1XTnu8qAOr6mD0fpMS080BZIWaEpD7RplI38GL0UOmusME5DBkrCtPYoL08ZrQDnBy5w8FYhaWIw==
+"@girs/shell-18@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/shell-18/-/shell-18-4.1.0.tgz#c6475faa1848093a3afb9303ec76d10b5187e2fa"
+  integrity sha512-AGFHEDHTeYryprLkhYZdQTQVrbIgpA0qJTvXDnN+aeIL5wE34OBI9/GjxnQM34i6r/3t1uiDkgYeElOQ54vH1A==
   dependencies:
-    "@girs/atk-1.0" "2.58.0-4.0.0-beta.38"
-    "@girs/cairo-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/clutter-17" "17.0.0-4.0.0-beta.38"
-    "@girs/cogl-17" "17.0.0-4.0.0-beta.38"
-    "@girs/freetype2-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gck-2" "4.4.0-4.0.0-beta.38"
-    "@girs/gcr-4" "4.4.0-4.0.0-beta.38"
-    "@girs/gdesktopenums-3.0" "3.0.0-4.0.0-beta.38"
-    "@girs/gdkpixbuf-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/giounix-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/gl-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/graphene-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/gvc-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/harfbuzz-0.0" "11.5.0-4.0.0-beta.38"
-    "@girs/meta-17" "17.0.0-4.0.0-beta.38"
-    "@girs/mtk-17" "17.0.0-4.0.0-beta.38"
-    "@girs/nm-1.0" "1.49.4-4.0.0-beta.38"
-    "@girs/pango-1.0" "1.57.0-4.0.0-beta.38"
-    "@girs/polkit-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/polkitagent-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/st-17" "17.0.0-4.0.0-beta.38"
-    "@girs/xfixes-4.0" "4.0.0-4.0.0-beta.38"
-    "@girs/xlib-2.0" "2.0.0-4.0.0-beta.38"
+    "@girs/atk-1.0" "^4.1.0"
+    "@girs/cairo-1.0" "^4.1.0"
+    "@girs/clutter-18" "^4.1.0"
+    "@girs/cogl-18" "^4.1.0"
+    "@girs/freetype2-2.0" "^4.1.0"
+    "@girs/gck-2" "^4.1.0"
+    "@girs/gcr-4" "^4.1.0"
+    "@girs/gdesktopenums-3.0" "^4.1.0"
+    "@girs/gdkpixbuf-2.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/giounix-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/gl-1.0" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/graphene-1.0" "^4.1.0"
+    "@girs/gvc-1.0" "^4.1.0"
+    "@girs/harfbuzz-0.0" "^4.1.0"
+    "@girs/meta-18" "^4.1.0"
+    "@girs/mtk-18" "^4.1.0"
+    "@girs/nm-1.0" "^4.1.0"
+    "@girs/pango-1.0" "^4.1.0"
+    "@girs/polkit-1.0" "^4.1.0"
+    "@girs/polkitagent-1.0" "^4.1.0"
+    "@girs/st-18" "^4.1.0"
+    "@girs/xfixes-4.0" "^4.1.0"
+    "@girs/xlib-2.0" "^4.1.0"
 
-"@girs/shew-0@^0.0.0-4.0.0-beta.38":
-  version "0.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/shew-0/-/shew-0-0.0.0-4.0.0-beta.38.tgz#d5b2de42b3642db65633a66d68aefa91f41d20c5"
-  integrity sha512-tNnIRXseBBrVXk2v5t5MkSM23sAcNvnUMrLLEJYyjn2iTmspImvIT/0s8obPkJk2rK+TwP3nlgPjJILkUDWnaw==
+"@girs/shew-0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/shew-0/-/shew-0-4.1.0.tgz#28a4916c320901a3e11e89eb4b2e0a4fccc282cb"
+  integrity sha512-ErZ+tzi9SQBHIqOD+Arprk7iFw8cweQmp2aXQe4yol2i6cj8VbSow2OinjgBBJzoHGyPCKCuIQLzjDEzTWKIig==
   dependencies:
-    "@girs/cairo-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/freetype2-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gdk-4.0" "4.0.0-4.0.0-beta.38"
-    "@girs/gdkpixbuf-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/graphene-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/gsk-4.0" "4.0.0-4.0.0-beta.38"
-    "@girs/gtk-4.0" "4.20.1-4.0.0-beta.38"
-    "@girs/harfbuzz-0.0" "11.5.0-4.0.0-beta.38"
-    "@girs/pango-1.0" "1.57.0-4.0.0-beta.38"
-    "@girs/pangocairo-1.0" "1.0.0-4.0.0-beta.38"
+    "@girs/cairo-1.0" "^4.1.0"
+    "@girs/freetype2-2.0" "^4.1.0"
+    "@girs/gdk-4.0" "^4.1.0"
+    "@girs/gdkpixbuf-2.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/graphene-1.0" "^4.1.0"
+    "@girs/gsk-4.0" "^4.1.0"
+    "@girs/gtk-4.0" "^4.1.0"
+    "@girs/harfbuzz-0.0" "^4.1.0"
+    "@girs/pango-1.0" "^4.1.0"
+    "@girs/pangocairo-1.0" "^4.1.0"
 
 "@girs/soup-3.0@^3.6.4-4.0.0-beta.23":
   version "3.6.4-4.0.0-beta.23"
@@ -888,58 +878,58 @@
     "@girs/gmodule-2.0" "^2.0.0-4.0.0-beta.23"
     "@girs/gobject-2.0" "^2.84.0-4.0.0-beta.23"
 
-"@girs/st-17@17.0.0-4.0.0-beta.38", "@girs/st-17@^17.0.0-4.0.0-beta.38":
-  version "17.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/st-17/-/st-17-17.0.0-4.0.0-beta.38.tgz#792f2fc307e5bd1dcd30072e7d3995140be71cf3"
-  integrity sha512-AGW+9E2SRZl1fD1q7iiDSaeR8AWV8zxYnlMixjoSGDP+MYiG2tb15l5dERZiszDUoIe0s8COvVbzfLp1ocSSlw==
+"@girs/st-18@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/st-18/-/st-18-4.1.0.tgz#f6d96c746a5a8d786a0a0fd43319ecd44261a020"
+  integrity sha512-Ki/B94KToCbl19nU3q1RaPcwU2X3jswBXZhSRFA+8envBdFRWvXaIxEyB9rL9dK5TlO17/MygdCc3cdBmmc4jA==
   dependencies:
-    "@girs/atk-1.0" "2.58.0-4.0.0-beta.38"
-    "@girs/cairo-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/clutter-17" "17.0.0-4.0.0-beta.38"
-    "@girs/cogl-17" "17.0.0-4.0.0-beta.38"
-    "@girs/freetype2-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gdesktopenums-3.0" "3.0.0-4.0.0-beta.38"
-    "@girs/gdkpixbuf-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/gl-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/graphene-1.0" "1.0.0-4.0.0-beta.38"
-    "@girs/harfbuzz-0.0" "11.5.0-4.0.0-beta.38"
-    "@girs/meta-17" "17.0.0-4.0.0-beta.38"
-    "@girs/mtk-17" "17.0.0-4.0.0-beta.38"
-    "@girs/pango-1.0" "1.57.0-4.0.0-beta.38"
-    "@girs/xfixes-4.0" "4.0.0-4.0.0-beta.38"
-    "@girs/xlib-2.0" "2.0.0-4.0.0-beta.38"
+    "@girs/atk-1.0" "^4.1.0"
+    "@girs/cairo-1.0" "^4.1.0"
+    "@girs/clutter-18" "^4.1.0"
+    "@girs/cogl-18" "^4.1.0"
+    "@girs/freetype2-2.0" "^4.1.0"
+    "@girs/gdesktopenums-3.0" "^4.1.0"
+    "@girs/gdkpixbuf-2.0" "^4.1.0"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/gl-1.0" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
+    "@girs/graphene-1.0" "^4.1.0"
+    "@girs/harfbuzz-0.0" "^4.1.0"
+    "@girs/meta-18" "^4.1.0"
+    "@girs/mtk-18" "^4.1.0"
+    "@girs/pango-1.0" "^4.1.0"
+    "@girs/xfixes-4.0" "^4.1.0"
+    "@girs/xlib-2.0" "^4.1.0"
 
-"@girs/upowerglib-1.0@^0.99.1-4.0.0-beta.38":
-  version "0.99.1-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/upowerglib-1.0/-/upowerglib-1.0-0.99.1-4.0.0-beta.38.tgz#57fc944b8df0312f5c637f50422c53c408905c03"
-  integrity sha512-tZTnoX4S1HbmgwsZfSWrs3uD+KKPdNX+YkEiu9Zz92dt6dPopV0oHa+10auo06hPjZbwaUMgTlGZ9bofeQCw6Q==
+"@girs/upowerglib-1.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/upowerglib-1.0/-/upowerglib-1.0-4.1.0.tgz#731f2502d16ddb630494d8265d9ebcf685a306ce"
+  integrity sha512-GLLY6HiRPD0LainaJc442l3Vf/vSu2cii5IYK36BvGjOSx712cp5d4/Xb80a/TA9/Jrbqr3tO8j8rzNjGRrmAw==
   dependencies:
-    "@girs/gio-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/glib-2.0" "2.86.0-4.0.0-beta.38"
-    "@girs/gmodule-2.0" "2.0.0-4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gio-2.0" "^4.1.0"
+    "@girs/gjs" "^4.1.0"
+    "@girs/glib-2.0" "^4.1.0"
+    "@girs/gmodule-2.0" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/xfixes-4.0@4.0.0-4.0.0-beta.38":
-  version "4.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/xfixes-4.0/-/xfixes-4.0-4.0.0-4.0.0-beta.38.tgz#3ff41c328710d2cccb05a06df5f76cc94a443b75"
-  integrity sha512-wca07voYv60UdTCCr8gPJ9GARR+GZyLu6grZZs/GftZ0w00VP3NQK2kJedi28EGwK3Row2nQtsCtQHZGrXH/VA==
+"@girs/xfixes-4.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/xfixes-4.0/-/xfixes-4.0-4.1.0.tgz#2508ef963269596b6df74c81c3fab7fb85d93ed5"
+  integrity sha512-WiS3TneSclpsUHcgXsU5Gj3LOcxiYeT8h2FM4PbOVarOGfMMNTdxDWp3kJdRuuUboKaepLCGSZY3MN53YtT6jA==
   dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
-"@girs/xlib-2.0@2.0.0-4.0.0-beta.38":
-  version "2.0.0-4.0.0-beta.38"
-  resolved "https://registry.yarnpkg.com/@girs/xlib-2.0/-/xlib-2.0-2.0.0-4.0.0-beta.38.tgz#a44a6bfc9237a695b2bf022b7405ff5ad0e32b6a"
-  integrity sha512-PK3s6NowmlY65E/Y9BqwR1lVKsZSWQJm/za1I47SvL1IVWcEHYWRZdDtYZjfmbUlUqqKkfoMt+bUCmhmQk/eYQ==
+"@girs/xlib-2.0@^4.1.0":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@girs/xlib-2.0/-/xlib-2.0-4.1.0.tgz#5eb0e649cc568c702271740bc6bdd2c483cab988"
+  integrity sha512-dLV0ObD16/+909MXi41ccYZqeh5G8uvi4uSzaX4H++kgOOA0D81PBacPjxLEEGizbLw/rzf46elwy6OHyjc/8Q==
   dependencies:
-    "@girs/gjs" "4.0.0-beta.38"
-    "@girs/gobject-2.0" "2.86.0-4.0.0-beta.38"
+    "@girs/gjs" "^4.1.0"
+    "@girs/gobject-2.0" "^4.1.0"
 
 "@humanfs/core@^0.19.1":
   version "0.19.1"
